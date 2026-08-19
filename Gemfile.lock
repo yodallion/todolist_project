@@ -10,6 +10,7 @@ GEM
       minitest (>= 5.0, < 7)
       ruby-progressbar
     ruby-progressbar (1.13.0)
+    stamp (0.7.0)
 
 PLATFORMS
   ruby
@@ -18,6 +19,7 @@ PLATFORMS
 DEPENDENCIES
   minitest (~> 5.10)
   minitest-reporters (~> 1.1)
+  stamp (~> 0.6)
 
 CHECKSUMS
   ansi (1.6.0) sha256=ac9ea0c0ea8d32fb4e271348e609963ac78882f34b73836c2a02b3622e666658
@@ -25,6 +27,7 @@ CHECKSUMS
   minitest (5.27.0) sha256=2d3b17f8a36fe7801c1adcffdbc38233b938eb0b4966e97a6739055a45fa77d5
   minitest-reporters (1.8.0) sha256=8ce5280fb73ad3178ae525454df169b6f28c1b38b1d088ea91815d3a370ba384
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
+  stamp (0.7.0) sha256=c5f3055dfa86904a38d62f9775cf231cb3169dc4944d9170b6161848b9a36905
 
 RUBY VERSION
   ruby 3.2.8
