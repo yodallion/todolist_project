@@ -9,6 +9,7 @@ GEM
       builder
       minitest (>= 5.0, < 7)
       ruby-progressbar
+    rake (13.4.2)
     ruby-progressbar (1.13.0)
     stamp (0.7.0)
 
@@ -19,6 +20,7 @@ PLATFORMS
 DEPENDENCIES
   minitest (~> 5.10)
   minitest-reporters (~> 1.1)
+  rake
   stamp (~> 0.6)
 
 CHECKSUMS
@@ -26,6 +28,7 @@ CHECKSUMS
   builder (3.3.0) sha256=497918d2f9dca528fdca4b88d84e4ef4387256d984b8154e9d5d3fe5a9c8835f
   minitest (5.27.0) sha256=2d3b17f8a36fe7801c1adcffdbc38233b938eb0b4966e97a6739055a45fa77d5
   minitest-reporters (1.8.0) sha256=8ce5280fb73ad3178ae525454df169b6f28c1b38b1d088ea91815d3a370ba384
+  rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   stamp (0.7.0) sha256=c5f3055dfa86904a38d62f9775cf231cb3169dc4944d9170b6161848b9a36905
 
